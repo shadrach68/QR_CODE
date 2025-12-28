@@ -1,0 +1,16 @@
+{
+  "name": "qr-code-generator",
+  "version": "1.0.0",
+  "description": "this is a qr-code generator project",
+  "license": "ISC",
+  "author": "chukwunweike",
+  "type": "module",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "inquirer": "^12.9.0",
+    "qr-image": "^3.2.0"
+  }
+}
